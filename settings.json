@@ -1,0 +1,138 @@
+{
+  "terminal.integrated.env.osx": {},
+  "workbench.iconTheme": "symbols",
+  "console-ninja.featureSet": "Community",
+  "database-client.autoSync": true,
+  "snyk.advanced.cliPath": "/Users/danielh/Library/Application Support/snyk/vscode-cli/snyk-macos-arm64",
+  "snyk.folderConfigs": [
+    {
+      "folderPath": "/Users/danielh/dev/alvomarcado",
+      "baseBranch": "main",
+      "localBranches": ["TESTE", "main"]
+    }
+  ],
+  "trivy.binaryPath": "/Users/danielh/.vscode/extensions/aquasecurityofficial.trivy-vulnerability-scanner-1.7.0/trivy",
+  "files.exclude": {
+    "**/.trunk/*actions/": true,
+    "**/.trunk/*logs/": true,
+    "**/.trunk/*notifications/": true,
+    "**/.trunk/*out/": true,
+    "**/.trunk/*plugins/": true
+  },
+  "files.watcherExclude": {
+    "**/.trunk/*actions/": true,
+    "**/.trunk/*logs/": true,
+    "**/.trunk/*notifications/": true,
+    "**/.trunk/*out/": true,
+    "**/.trunk/*plugins/": true
+  },
+  "editor.defaultFormatter": "trunk.io",
+  "redhat.telemetry.enabled": true,
+  "chat.editing.confirmEditRequestRetry": false,
+  "snyk.yesWelcomeNotification": false,
+  "snyk.trustedFolders": [
+    "/Users/danielh/dev/alvomarcado",
+    "/Users/danielh/dev/calculadora-next"
+  ],
+  "chat.editing.confirmEditRequestRemoval": false,
+  "explorer.confirmDelete": false,
+  "git.enableSmartCommit": true,
+  "terminal.integrated.env.windows": {},
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    "/var/folders/nc/b0b8nq_16j13mdhq4j6zpbvc0000gn/T/postman-collections-post-response.instructions.md": true,
+    "/var/folders/nc/b0b8nq_16j13mdhq4j6zpbvc0000gn/T/postman-collections-pre-request.instructions.md": true,
+    "/var/folders/nc/b0b8nq_16j13mdhq4j6zpbvc0000gn/T/postman-folder-post-response.instructions.md": true,
+    "/var/folders/nc/b0b8nq_16j13mdhq4j6zpbvc0000gn/T/postman-folder-pre-request.instructions.md": true,
+    "/var/folders/nc/b0b8nq_16j13mdhq4j6zpbvc0000gn/T/postman-http-request-post-response.instructions.md": true,
+    "/var/folders/nc/b0b8nq_16j13mdhq4j6zpbvc0000gn/T/postman-http-request-pre-request.instructions.md": true,
+    "C:\\Users\\SRV01\\AppData\\Local\\Temp\\postman-collections-post-response.instructions.md": true,
+    "C:\\Users\\SRV01\\AppData\\Local\\Temp\\postman-collections-pre-request.instructions.md": true,
+    "C:\\Users\\SRV01\\AppData\\Local\\Temp\\postman-folder-post-response.instructions.md": true,
+    "C:\\Users\\SRV01\\AppData\\Local\\Temp\\postman-folder-pre-request.instructions.md": true,
+    "C:\\Users\\SRV01\\AppData\\Local\\Temp\\postman-http-request-post-response.instructions.md": true,
+    "C:\\Users\\SRV01\\AppData\\Local\\Temp\\postman-http-request-pre-request.instructions.md": true
+  },
+  "workbench.colorTheme": "Vesper Vibrant",
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "hb432.prettier-eslint-typescript"
+  },
+  "explorer.confirmDragAndDrop": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "chat.mcp.gallery.enabled": true,
+  "chat.mcp.serverSampling": {
+    "Global no Code: figma/mcp-server-guide": {
+      "allowedModels": [
+        "copilot/claude-3.5-sonnet",
+        "copilot/claude-3.7-sonnet",
+        "copilot/claude-3.7-sonnet-thought",
+        "copilot/claude-sonnet-4",
+        "copilot/claude-sonnet-4.5",
+        "copilot/gemini-2.0-flash-001",
+        "copilot/gemini-2.5-pro",
+        "copilot/gpt-4.1",
+        "copilot/gpt-4o",
+        "copilot/gpt-5",
+        "copilot/gpt-5-mini",
+        "copilot/gpt-5-codex",
+        "copilot/grok-code-fast-1",
+        "copilot/o3-mini",
+        "copilot/o4-mini",
+        "copilot/auto"
+      ]
+    }
+  },
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "docker.extension.enableComposeLanguageServer": false,
+  "security.promptForLocalFileProtocolHandling": false,
+  "chat.agent.maxRequests": 50,
+  "security.workspace.trust.untrustedFiles": "open",
+  "workbench.colorCustomizations": {},
+  "workbench.productIconTheme": "viraUIIcons",
+  "window.titleBarStyle": "custom",
+  "geminicodeassist.project": "arched-axiom-t8v0d",
+  "chat.checkpoints.showFileChanges": true,
+  "chat.emptyState.history.enabled": true,
+  "inlineChat.enableV2": true,
+  "inlineChat.finishOnType": true,
+  "inlineChat.hideOnRequest": true,
+  "chat.useCloudButtonV2": true,
+  "chat.useNestedAgentsMdFiles": true,
+  "inlineChat.notebookAgent": true,
+  "workbench.startupEditor": "none",
+  "editor.linkedEditing": true,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "pubspec.yaml": "pubspec.lock,pubspec_overrides.yaml,.packages,.flutter-plugins,.flutter-plugins-dependencies,.metadata",
+    "*.dart": "${capture}.g.dart",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+  },
+  "githubPullRequests.createOnPublishBranch": "never"
+}
